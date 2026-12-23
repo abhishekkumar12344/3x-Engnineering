@@ -1,0 +1,4 @@
+.detail{display:grid;grid-template-columns:1fr 280px;gap:1rem}@media(max-width:900px){.detail{grid-template-columns:1fr}}
+dl{display:grid;grid-template-columns:140px 1fr;gap:.35rem .8rem;margin:0}dt{color:var(--muted)}dd{margin:0}
+.timeline{list-style:none;padding:0;margin:0 0 1rem;border-left:3px solid var(--line)}.timeline li{padding:.3rem 0 .6rem .8rem}.timeline small{display:block;color:var(--muted)}
+.qr{text-align:center}.qr img{max-width:100%;border:1px solid var(--line)}.qr p{color:var(--muted);font-size:.85rem}

@@ -1,0 +1,2 @@
+.docs{display:grid;grid-template-columns:1fr 1.4fr;gap:1rem}@media(max-width:900px){.docs{grid-template-columns:1fr}}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}.list li{display:flex;flex-direction:column;gap:.2rem}.list small{color:var(--muted)}.btn.on{border-color:var(--orange);color:var(--orange)}

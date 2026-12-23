@@ -1,0 +1,16 @@
+:root{--navy:#0b2545;--navy-2:#13315c;--orange:#e8710a;--blue:#2f6fed;--bg:#f3f5f8;--card:#fff;--line:#dde2ea;--text:#16202e;--muted:#667085;--ok:#1a7f4b;--bad:#c0392b;--r:6px}
+*{box-sizing:border-box}body{margin:0;font-family:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.5}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","Segoe UI",sans-serif;margin:0 0 .5rem;color:var(--navy)}h1{font-size:1.6rem}
+button,input,select,textarea{font:inherit}a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem;margin-bottom:1rem}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:var(--r);padding:.5rem .95rem;cursor:pointer}.btn:hover{background:var(--navy-2)}
+.btn.accent{background:var(--orange)}.btn.ghost{background:transparent;color:var(--navy);border:1px solid var(--line)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.field{display:flex;flex-direction:column;gap:.25rem;margin-bottom:.8rem}.field label{font-size:.85rem;color:var(--muted)}
+.field input,.field select,.field textarea{padding:.5rem .6rem;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.msg{padding:.6rem .8rem;border-radius:var(--r);margin-bottom:.8rem}.msg.error{background:#fdecea;color:var(--bad)}.msg.ok{background:#e8f6ee;color:var(--ok)}
+.empty,.loading{color:var(--muted);padding:1.2rem;text-align:center}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-weight:500;font-size:.85rem}
+.badge{display:inline-block;padding:.1rem .55rem;border-radius:999px;font-size:.8rem;background:#e7ebf2;color:var(--navy)}
+.badge.approved,.badge.released,.badge.valid,.badge.active{background:#e8f6ee;color:var(--ok)}.badge.rejected,.badge.revoked,.badge.expired{background:#fdecea;color:var(--bad)}.badge.submitted,.badge.quarantine,.badge.draft{background:#fff1e0;color:#a85300}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem}

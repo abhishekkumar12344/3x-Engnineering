@@ -1,0 +1,6 @@
+.form h2{font-size:1.1rem}
+.qr-overlay{position:fixed;inset:0;z-index:20;background:#0b254599;display:grid;place-items:center;padding:1rem}
+.qr-panel{width:min(360px,100%);text-align:center}
+.qr-panel>button{display:block;margin-left:auto}
+.qr-panel img{display:block;width:240px;max-width:100%;height:auto;margin:.5rem auto}
+.qr-panel p{color:var(--muted);font-size:.9rem}

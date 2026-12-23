@@ -1,0 +1,26 @@
+.operations-page{display:flex;flex-direction:column;gap:.8rem}
+.operations-page .dashboard-heading{justify-content:space-between;align-items:flex-start}
+.operations-page .dashboard-heading p{margin:.2rem 0;color:var(--muted)}
+.operations-page .ops-form h2,.operations-page .card h2{font-size:1.05rem}
+.operations-page .ops-form{margin:0}
+.operations-page .ops-form .field{margin-bottom:0}
+.operations-page .ops-list-heading{justify-content:space-between;margin-bottom:.6rem}
+.operations-page .ops-tabs{margin:.2rem 0}
+.operations-page td strong,.operations-page td small{display:block}
+.operations-page td small{color:var(--muted);max-width:260px;overflow:hidden;text-overflow:ellipsis}
+.operations-page .ops-candidates{list-style:none;padding:0;margin:0}
+.operations-page .ops-candidates li{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.operations-page .ops-candidates li:last-child{border-bottom:0}
+.operations-page .ops-candidates small{display:block;color:var(--muted)}
+.operations-page .task-create{margin:.5rem 0 1rem}
+.operations-page .task-create input{flex:1;min-width:220px;padding:.5rem .6rem;border:1px solid var(--line);border-radius:var(--r)}
+.operations-page .ops-tasks{list-style:none;padding:0;margin:0}
+.operations-page .ops-tasks li{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+.operations-page .ops-tasks li:last-child{border-bottom:0}
+.operations-page .ops-tasks small{display:block;color:var(--muted)}
+.operations-page .table-wrap td .row{min-width:170px}
+@media(max-width:600px){
+  .operations-page .dashboard-heading{flex-direction:column}
+  .operations-page .ops-candidates li{align-items:flex-start;flex-direction:column}
+  .operations-page .ops-candidates .btn{width:100%}
+}
